@@ -1,5 +1,5 @@
 {
-  "updated": "2026-08-31T00:25:02.033Z",
+  "updated": "2026-10-07T06:01:11.107Z",
   "games": [
     {
       "id": "g1785571573614vkkp",
@@ -3160,6 +3160,480 @@
           "blk": 0,
           "foul": 0,
           "wld": "loss"
+        }
+      ]
+    },
+    {
+      "id": "g17913528110148psl",
+      "gameNo": "261007-1",
+      "rows": [
+        {
+          "name": "한종근",
+          "fg3": 1,
+          "fg2": 9,
+          "ft": 0,
+          "ast": 6,
+          "reb": 10,
+          "stl": 3,
+          "blk": 1,
+          "foul": 0,
+          "wld": "win"
+        },
+        {
+          "name": "홍승표",
+          "fg3": 5,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 5,
+          "reb": 7,
+          "stl": 2,
+          "blk": 1,
+          "foul": 3,
+          "wld": "win"
+        },
+        {
+          "name": "박민수",
+          "fg3": 0,
+          "fg2": 6,
+          "ft": 0,
+          "ast": 4,
+          "reb": 3,
+          "stl": 2,
+          "blk": 0,
+          "foul": 2,
+          "wld": "win"
+        },
+        {
+          "name": "김택승",
+          "fg3": 0,
+          "fg2": 2,
+          "ft": 2,
+          "ast": 1,
+          "reb": 10,
+          "stl": 1,
+          "blk": 0,
+          "foul": 0,
+          "wld": "win"
+        },
+        {
+          "name": "공유승",
+          "fg3": 0,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 1,
+          "reb": 1,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "win"
+        },
+        {
+          "name": "김시준",
+          "fg3": 0,
+          "fg2": 1,
+          "ft": 0,
+          "ast": 4,
+          "reb": 0,
+          "stl": 1,
+          "blk": 0,
+          "foul": 0,
+          "wld": "win"
+        },
+        {
+          "name": "임종준",
+          "fg3": 0,
+          "fg2": 7,
+          "ft": 7,
+          "ast": 0,
+          "reb": 1,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "loss"
+        },
+        {
+          "name": "최윤수",
+          "fg3": 0,
+          "fg2": 8,
+          "ft": 0,
+          "ast": 3,
+          "reb": 8,
+          "stl": 0,
+          "blk": 0,
+          "foul": 2,
+          "wld": "loss"
+        },
+        {
+          "name": "최현웅",
+          "fg3": 0,
+          "fg2": 3,
+          "ft": 3,
+          "ast": 3,
+          "reb": 9,
+          "stl": 0,
+          "blk": 0,
+          "foul": 2,
+          "wld": "loss"
+        },
+        {
+          "name": "최재호",
+          "fg3": 0,
+          "fg2": 4,
+          "ft": 0,
+          "ast": 5,
+          "reb": 1,
+          "stl": 1,
+          "blk": 1,
+          "foul": 1,
+          "wld": "loss"
+        },
+        {
+          "name": "정승호",
+          "fg3": 0,
+          "fg2": 1,
+          "ft": 1,
+          "ast": 0,
+          "reb": 1,
+          "stl": 0,
+          "blk": 0,
+          "foul": 1,
+          "wld": "loss"
+        },
+        {
+          "name": "김민성",
+          "fg3": 0,
+          "fg2": 1,
+          "ft": 0,
+          "ast": 1,
+          "reb": 3,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "loss"
+        },
+        {
+          "name": "강태원",
+          "fg3": 0,
+          "fg2": 0,
+          "ft": 0,
+          "ast": 1,
+          "reb": 2,
+          "stl": 0,
+          "blk": 0,
+          "foul": 1,
+          "wld": "loss"
+        }
+      ]
+    },
+    {
+      "id": "g1791352811018n935",
+      "gameNo": "261007-2",
+      "rows": [
+        {
+          "name": "권순우",
+          "fg3": 3,
+          "fg2": 5,
+          "ft": 0,
+          "ast": 2,
+          "reb": 2,
+          "stl": 2,
+          "blk": 1,
+          "foul": 4,
+          "wld": "draw"
+        },
+        {
+          "name": "주수현",
+          "fg3": 0,
+          "fg2": 9,
+          "ft": 0,
+          "ast": 1,
+          "reb": 3,
+          "stl": 2,
+          "blk": 0,
+          "foul": 2,
+          "wld": "draw"
+        },
+        {
+          "name": "류동근",
+          "fg3": 1,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 1,
+          "reb": 10,
+          "stl": 1,
+          "blk": 1,
+          "foul": 1,
+          "wld": "draw"
+        },
+        {
+          "name": "이우조",
+          "fg3": 0,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 2,
+          "reb": 8,
+          "stl": 0,
+          "blk": 1,
+          "foul": 1,
+          "wld": "draw"
+        },
+        {
+          "name": "김범우",
+          "fg3": 0,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 2,
+          "reb": 8,
+          "stl": 0,
+          "blk": 0,
+          "foul": 4,
+          "wld": "draw"
+        },
+        {
+          "name": "홍웅비",
+          "fg3": 1,
+          "fg2": 1,
+          "ft": 0,
+          "ast": 9,
+          "reb": 8,
+          "stl": 1,
+          "blk": 2,
+          "foul": 3,
+          "wld": "draw"
+        },
+        {
+          "name": "최현웅",
+          "fg3": 0,
+          "fg2": 8,
+          "ft": 1,
+          "ast": 5,
+          "reb": 11,
+          "stl": 0,
+          "blk": 1,
+          "foul": 4,
+          "wld": "draw"
+        },
+        {
+          "name": "최윤수",
+          "fg3": 0,
+          "fg2": 8,
+          "ft": 0,
+          "ast": 3,
+          "reb": 2,
+          "stl": 1,
+          "blk": 3,
+          "foul": 2,
+          "wld": "draw"
+        },
+        {
+          "name": "최재호",
+          "fg3": 0,
+          "fg2": 7,
+          "ft": 0,
+          "ast": 2,
+          "reb": 13,
+          "stl": 1,
+          "blk": 3,
+          "foul": 2,
+          "wld": "draw"
+        },
+        {
+          "name": "강태원",
+          "fg3": 3,
+          "fg2": 0,
+          "ft": 3,
+          "ast": 5,
+          "reb": 4,
+          "stl": 0,
+          "blk": 0,
+          "foul": 2,
+          "wld": "draw"
+        },
+        {
+          "name": "김민성",
+          "fg3": 0,
+          "fg2": 2,
+          "ft": 0,
+          "ast": 3,
+          "reb": 3,
+          "stl": 1,
+          "blk": 0,
+          "foul": 3,
+          "wld": "draw"
+        },
+        {
+          "name": "임종준",
+          "fg3": 0,
+          "fg2": 0,
+          "ft": 0,
+          "ast": 0,
+          "reb": 0,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "draw"
+        },
+        {
+          "name": "정승호",
+          "fg3": 0,
+          "fg2": 0,
+          "ft": 0,
+          "ast": 1,
+          "reb": 1,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "draw"
+        }
+      ]
+    },
+    {
+      "id": "g1791352811025g6e9",
+      "gameNo": "261007-3",
+      "rows": [
+        {
+          "name": "권순우",
+          "fg3": 4,
+          "fg2": 2,
+          "ft": 0,
+          "ast": 2,
+          "reb": 4,
+          "stl": 0,
+          "blk": 0,
+          "foul": 2,
+          "wld": "loss"
+        },
+        {
+          "name": "홍웅비",
+          "fg3": 3,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 6,
+          "reb": 6,
+          "stl": 3,
+          "blk": 0,
+          "foul": 4,
+          "wld": "loss"
+        },
+        {
+          "name": "이우조",
+          "fg3": 0,
+          "fg2": 5,
+          "ft": 0,
+          "ast": 2,
+          "reb": 10,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "loss"
+        },
+        {
+          "name": "류동근",
+          "fg3": 1,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 1,
+          "reb": 1,
+          "stl": 1,
+          "blk": 0,
+          "foul": 0,
+          "wld": "loss"
+        },
+        {
+          "name": "주수현",
+          "fg3": 1,
+          "fg2": 1,
+          "ft": 0,
+          "ast": 2,
+          "reb": 3,
+          "stl": 0,
+          "blk": 1,
+          "foul": 2,
+          "wld": "loss"
+        },
+        {
+          "name": "김범우",
+          "fg3": 0,
+          "fg2": 2,
+          "ft": 0,
+          "ast": 0,
+          "reb": 4,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "loss"
+        },
+        {
+          "name": "박민수",
+          "fg3": 0,
+          "fg2": 10,
+          "ft": 0,
+          "ast": 5,
+          "reb": 2,
+          "stl": 4,
+          "blk": 0,
+          "foul": 4,
+          "wld": "win"
+        },
+        {
+          "name": "김택승",
+          "fg3": 0,
+          "fg2": 6,
+          "ft": 6,
+          "ast": 1,
+          "reb": 11,
+          "stl": 0,
+          "blk": 1,
+          "foul": 0,
+          "wld": "win"
+        },
+        {
+          "name": "홍승표",
+          "fg3": 4,
+          "fg2": 1,
+          "ft": 0,
+          "ast": 1,
+          "reb": 3,
+          "stl": 1,
+          "blk": 1,
+          "foul": 2,
+          "wld": "win"
+        },
+        {
+          "name": "한종근",
+          "fg3": 0,
+          "fg2": 3,
+          "ft": 0,
+          "ast": 4,
+          "reb": 4,
+          "stl": 0,
+          "blk": 2,
+          "foul": 3,
+          "wld": "win"
+        },
+        {
+          "name": "김시준",
+          "fg3": 2,
+          "fg2": 0,
+          "ft": 0,
+          "ast": 1,
+          "reb": 0,
+          "stl": 0,
+          "blk": 0,
+          "foul": 3,
+          "wld": "win"
+        },
+        {
+          "name": "공유승",
+          "fg3": 0,
+          "fg2": 1,
+          "ft": 0,
+          "ast": 2,
+          "reb": 1,
+          "stl": 0,
+          "blk": 0,
+          "foul": 0,
+          "wld": "win"
         }
       ]
     }
